@@ -1,0 +1,18 @@
+license="AGPL-3.0-or-later"
+[[mods]]
+modId="wizz_core"
+version="${version}"
+displayName="Wizz Core"
+description='Shared utilities for Wizz mods.'
+[[dependencies.wizz_core]]
+modId="neoforge"
+type="required"
+versionRange="[26.3.0.119,)"
+ordering="NONE"
+side="BOTH"
+[[dependencies.wizz_core]]
+modId="minecraft"
+type="required"
+versionRange="[26.3]"
+ordering="NONE"
+side="BOTH"
